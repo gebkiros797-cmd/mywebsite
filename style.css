@@ -1,0 +1,562 @@
+body{
+    font-family: arial;
+    font-size:25px;
+}
+img{
+    width:300px;
+}
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9; /* Light background */
+    color: #333;
+    text-align: center; /* Center the main content */
+}
+
+    margin: 0;
+    /* Display as flex to make contents horizontal */
+    display: flex;
+    background-color: #333;
+}
+eee{list-style:none;padding:0;margin:0;display:flex;justify-content:center;background-color:#34495e;border-bottom:3px solid #e74c3c;}.eee li{margin:0 10px;}.eee a{display:block;padding:15px 20px;color:white;text-decoration:none;font-family:'Arial',sans-serif;font-weight:bold;transition:background-color 0.3s ease color 0.3s ease;}.eee a:hover{background-color:#e74c3c;color:white;}
+.eee {
+    /* Removes the bullet points */
+    list-style: none;
+    /* Removes default browser padding and margin */
+    padding: 0;
+    margin: 0;
+    /* Uses Flexbox for easy horizontal alignment */
+    display: flex;
+    /* Centers the links horizontally on the screen */
+    justify-content: center;
+    /* Sets a background color for the bar */
+    background-color: #34495e; /* Dark Blue/Gray */
+    /* Optional: Sets a small border at the bottom */
+    border-bottom: 3px solid #e74c3c; /* Red accent */
+}
+
+/* Styling for the individual list items (the <li> elements) */
+.eee li {
+    /* Adds a little space between list items */
+    margin: 0 10px;
+}
+
+/* Styling for the actual link text (the <a> elements) */
+.eee a {
+    /* Makes the link take up the full padding area */
+    display: block;
+    /* Padding provides space around the text */
+    padding: 15px 20px;
+    /* Sets the text color */
+    color: white;
+    /* Removes the underline */
+    text-decoration: none;
+    /* Sets a clean font */
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    /* Smooth transition for hover effects */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect for when the mouse is over a link */
+.eee a:hover {
+    /* Changes the background color on hover */
+    background-color: #e74c3c; /* The Red accent color */
+    /* Changes the text color on hover */
+    color: white;
+}
+
+}
+h1 {
+    color: #007bff;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-top: 30px;
+    font-size: 1.8em;
+}
+
+/* --- Navigation Links (Temporary inline style) --- */
+/* Note: For better structure, the <a> tags should be inside a <nav> element in the body. */
+head a {
+    /* Styles for the links currently placed in the <head> */
+    display: inline-block;
+    color: #007bff;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 10px 5px;
+    border: 1px solid #007bff;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+head a:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* --- Main Content Container --- */
+.container {
+    max-width: 900px; /* Limits the main content width */
+    margin: 30px auto; /* Centers the container */
+    padding: 0 20px;
+}
+
+/* --- About Content Wrapper (Where Flexbox is used) --- */
+.about-content-wrapper {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: left; /* Reset text alignment inside the card */
+    display: flex; /* Enable Flexbox layout */
+    gap: 30px; /* Space between image and text */
+    align-items: flex-start; /* Aligns items to the start of the cross-axis */
+}
+
+/* --- Profile Image Styling --- */
+.about-image {
+    flex-shrink: 0; /* Prevents the image from shrinking */
+    width: 250px; /* Fixed width for the image container */
+}
+
+.about-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px; /* Slightly rounded corners for the photo */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* --- About Text Section --- */
+.about-text {
+    flex-grow: 1; /* Allows the text to take up the remaining space */
+}
+
+.summary {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #555;
+    margin-top: 0;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .about-content-wrapper {
+        flex-direction: column; /* Stack image and text vertically */
+        align-items: center; /* Center items when stacked */
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .about-image {
+        width: 100%; /* Image can take full width for better scaling */
+        text-align: center;
+    }
+
+    .about-image img {
+        width: 80%; /* Limit the image size on small screens */
+        max-width: 250px; /* Maintain a readable size */
+    }
+
+    .about-text {
+        text-align: center; /* Center text when image is stacked */
+    }
+}
+
+
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9; /* Light background for the page */
+    color: #333; /* Dark text for readability */
+}
+
+/* --- Container for centering content --- */
+main {
+    max-width: 1000px; /* Max width for the main content area */
+    margin: 20px auto; /* Center the container horizontally */
+    padding: 0 20px;
+    display: flex; /* Enable flexible layout for main and aside */
+    gap: 30px; /* Space between main content and sidebar */
+}
+
+/* --- Header and Navigation --- */
+header {
+    background: #007bff; /* Primary color */
+    color: white;
+    padding: 1em 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* --- Article (Blog Post) Styling --- */
+.content-area {
+    flex: 3; /* Main content takes up more space */
+    min-width: 0; /* Important for flex items */
+}
+
+article {
+    background: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+article header h3 {
+    color: #007bff;
+    margin-top: 0;
+}
+
+article p {
+    margin-bottom: 1em;
+}
+
+article a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin: 20px 0;
+}
+
+/* --- Aside (Sidebar) Styling --- */
+aside {
+    flex: 1; /* Sidebar takes up less space */
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    align-self: flex-start; /* Stick to the top of the main container */
+}
+
+aside h3 {
+    margin-top: 0;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+}
+
+aside a {
+    color: #333;
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+aside a:hover {
+    color: #007bff;
+}
+
+/* --- Footer --- */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+    font-size: 0.9em;
+}
+
+/* --- Responsive Design (Adjusting for smaller screens) --- */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column; /* Stack main content and sidebar vertically */
+    }
+
+    .content-area, aside {
+        flex: auto; /* Take full width */
+    }
+
+    aside {
+        margin-top: 20px; /* Add space above the stacked sidebar */
+    }
+}
+#introduction, #skills, #experience, #connect {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* On the about page, we want the main content to take the full width since there's no sidebar */
+/* This overrides the flex properties from the blog.html styling */
+/* IMPORTANT: We will rely on the main max-width from the existing CSS */
+main {
+    display: block; /* Remove the flex display for this specific page */
+}
+
+
+/* --- 2. Styling the Introduction Section (Photo & Bio) --- */
+
+#introduction h2 {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+#introduction img {
+    /* Style the headshot image */
+    display: block; /* Make it a block element to center it */
+    margin: 0 auto 20px auto; /* Center image horizontally and add bottom margin */
+    border-radius: 50%; /* Make the image circular */
+    border: 5px solid #007bff; /* Add a border around the image */
+    object-fit: cover; /* Ensure the image covers the area nicely */
+    width: 200px; /* Define size */
+    height: 200px; /* Define size */
+}
+
+
+/* --- 3. Styling the Skills Section --- */
+
+#skills h2 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.skills-list ul {
+    list-style-type: none; /* Remove default bullets */
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Use grid for a clean, responsive layout */
+    gap: 15px;
+}
+
+.skills-list li {
+    background-color: #f0f8ff; /* Light blue background for skill item */
+    padding: 15px;
+    border-left: 5px solid #007bff; /* Highlight strip */
+    border-radius: 4px;
+    font-size: 1.05em;
+    font-weight: 500;
+}
+
+
+/* --- 4. Styling Experience & Education --- */
+
+#experience article {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    transition: box-shadow 0.3s;
+}
+
+#experience article:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05); /* Subtle hover effect */
+}
+
+#experience h3 {
+    color: #007bff;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+#experience ul {
+    list-style: square; /* Use a square bullet */
+    margin-top: 10px;
+}
+
+
+/* --- 5. Styling Connect Section --- */
+
+#connect h2 {
+    color: #333;
+    text-align: center;
+}
+
+#connect p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#connect a {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 0 10px;
+    transition: background-color 0.3s, transform 0.2s;
+    font-weight: bold;
+}
+
+#connect a:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: translateY(-2px); /* Slight lift effect */
+}
+
+
+/* --- 6. Mobile Responsiveness Adjustments --- */
+
+@media (max-width: 600px) {
+    /* Reduce padding on mobile */
+    #introduction, #skills, #experience, #connect {
+        padding: 15px;
+    }
+
+    .skills-list ul {
+        grid-template-columns: 1fr; /* Stack skills list items vertically on small screens */
+    }
+}
+That's a well-structured projects.html file! Using <article> for each project card and grouping them under a <main class="projects-grid"> is excellent for styling.
+
+Here is the CSS code to turn those raw HTML elements into a clean, modern, and responsive project gallery. You should append this to your existing style.css file.
+
+🔨 CSS for the Projects Page (projects.html)
+CSS
+
+    /* --- 1. General Page Layout (Reusing Header/Footer Styles) --- */
+
+    /* Ensure the main content is centered and wide */
+main.projects-grid {
+    max-width: 1100px; /* Slightly wider than other content for the grid */
+    margin: 30px auto;
+    padding: 0 20px;
+    text-align: center; /* Center the main heading */
+}
+
+main.projects-grid h2 {
+    color: #007bff;
+    margin-bottom: 30px;
+    font-size: 2em;
+    border-bottom: 3px solid #007bff;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* --- 2. Projects Grid Container --- */
+
+/* Enable CSS Grid for the project layout */
+main.projects-grid {
+    display: grid;
+    /* Create responsive columns: 2 columns on desktop, minimum item width of 300px */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; /* Space between the project cards */
+}
+
+/* --- 3. Individual Project Card Styling --- */
+
+.project-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    /* Ensures image corners are contained */
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px); /* Lift card on hover */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Image Styling --- */
+
+.project-card figure {
+    margin: 0;
+    line-height: 0; /* Remove extra space below image */
+}
+
+.project-card img {
+    padding:20px;
+    width: 100%;
+    height: 200px; /* Fixed height for consistent card size */
+    object-fit: cover; /* Ensures image covers the area without distortion */
+}
+
+/* --- Project Details & Text --- */
+
+.project-details {
+    padding: 40px;
+}
+
+.project-details h3 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.5em;
+}
+
+.description {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.tech-stack {
+    font-size: 0.9em;
+    color: #007bff;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding-top: 5px;
+    border-top: 1px dashed #eee;
+}
+
+/* --- Project Links/Buttons --- */
+
+.project-links a {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-size: 0.9em;
+    transition: background-color 0.3s;
+}
+
+.project-links a:hover {
+    background-color: #0056b3;
